@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Νικόλας Ζωζώνης - Luxury Sales Executive CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ΒΑΣΙΚΟ ΣΤΥΛ */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333333;
+            background-color: #F9F9F9;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* CONTAINER ΓΙΑ ΤΟΝ ΛΕΥΚΟ ΧΩΡΟ */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* ΤΥΠΟΓΡΑΦΙΑ & ΤΟΝΟΣ ΠΟΛΥΤΕΛΕΙΑΣ */
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 0.1em;
+            color: #000000;
+            text-align: center;
+        }
+        .header h2 {
+            font-size: 1.2em;
+            letter-spacing: 5px;
+            font-weight: 300;
+            text-transform: uppercase;
+            color: #555555;
+            border-bottom: 1px solid #E0E0E0;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+
+        /* ΧΡΩΜΑ ΕΜΦΑΣΗΣ (Brushed Gold) */
+        .accent-text, .section-title a {
+            color: #B8860B; /* Brushed Gold */
+            text-decoration: none;
+        }
+        .section-title {
+            color: #333333;
+            font-size: 1.5em;
+            border-bottom: 2px solid #B8860B;
+            padding-bottom: 5px;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* ΕΜΠΕΙΡΙΑ & ΕΠΙΤΕΥΓΜΑΤΑ */
+        .experience-item {
+            margin-bottom: 30px;
+            padding-left: 15px;
+            border-left: 3px solid #E0E0E0;
+        }
+        .experience-item h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 1.3em;
+            color: #444;
+        }
+        .experience-item .role-details {
+            font-style: italic;
+            color: #777;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        .experience-item ul {
+            padding-left: 20px;
+        }
+
+        /* ΔΕΞΙΟΤΗΤΕΣ & ΕΠΙΚΟΙΝΩΝΙΑ */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        .skills-list li {
+            background-color: #EEEEEE;
+            display: inline-block;
+            padding: 8px 15px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+        
+        .contact-info {
+            list-style: none;
+            padding: 0;
+        }
+        
+        /* RESPONSIVENESS (Για κινητά) */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2.5em;
+            }
+            .header h2 {
+                font-size: 1em;
+                letter-spacing: 3px;
+            }
+            .container {
+                padding: 20px 10px;
+            }
+            .skills-list li {
+                display: block;
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ΝΙΚΟΛΑΣ ΖΩΖΩΝΗΣ</h1>
+            <h2>EXECUTIVE ΠΩΛΗΣΕΩΝ & ΕΤΑΙΡΕΙΩΝ ΠΟΛΥΤΕΛΕΙΑΣ</h2>
+        </div>
+
+        <p style="font-size: 1.1em; margin-top: 30px; text-align: center; font-weight: 300;">
+            "Με <span class="accent-text">δεκαπέντε και πλέον έτη</span> διεθνούς εμπειρίας σε κορυφαία brand του λιανεμπορίου, της φιλοξενίας και της μόδας, όπως <span class="accent-text">Louis Vuitton, Gucci, Fendi, και Harrods</span>, το προφίλ μου συνδυάζει την αριστεία στην πώληση με την εξειδίκευση στην εμπειρία του πελάτη.
+            Στοχεύω σε ηγετικούς ρόλους B2B / B2C Πωλήσεων και Store Management, όπου η επικοινωνία υψηλού επιπέδου και η δημιουργία μακροχρόνιων σχέσεων αποτελούν τον ακρογωνιαίο λίθο της επιτυχίας."
+        </p>
+
+        <h3 class="section-title">ΕΠΑΓΓΕΛΜΑΤΙΚΗ ΕΜΠΕΙΡΙΑ</h3>
+
+        <div class="experience-item">
+            <h3>Store Deputy Manager - Customer Experience, Vakko</h3>
+            <p class="role-details">Αθήνα, Ελλάδα | Φεβ 2025 - Οκτ</p>
+            <ul>
+                <li>Ενίσχυση της αφοσίωσης των πελατών, επιτυγχάνοντας <span class="accent-text">15% βελτίωση στην ικανοποίηση</span> και μείωση του χρόνου επίλυσης προβλημάτων κατά <span class="accent-text">20%</span>.</li>
+                <li>Οδήγηση εμπορικής απόδοσης μέσω υποστήριξης πρωτοβουλιών cross-selling, συμβάλλοντας σε υψηλότερο έσοδο boutique.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Store Manager, Longchamp Boutique</h3>
+            <p class="role-details">Αθήνα | Νοε 2023 - Οκτ 2024</p>
+            <ul>
+                <li>Εφαρμογή στρατηγικής clienteling, αυξάνοντας τους <span class="accent-text">επαναλαμβανόμενους πελάτες κατά 30%</span>.</li>
+                <li>Διατήρηση μέσου ποσοστού ικανοποίησης <span class="accent-text">95%</span> και μείωση των παραπόνων κατά 25%.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Assistant Store Manager, Zara Flagship Store</h3>
+            <p class="role-details">Βερολίνο, Γερμανία | Μαρ 2023 - Νοε 2023</p>
+            <ul>
+                <li>Ηγεσία και υποστήριξη ομάδας 40 ατόμων σε ένα flagship κατάστημα υψηλού όγκου.</li>
+                <li>Ενίσχυση της παραγωγικότητας του sales floor μέσω coaching σε τεχνικές πωλήσεων και γνώση προϊόντος.</li>
+            </ul>
+        </div>
+
+        <h3 class="section-title">ΒΑΣΙΚΕΣ ΔΕΞΙΟΤΗΤΕΣ</h3>
+        <p style="font-weight: 600; margin-top: 20px;">Εμπορικές Δεξιότητες & Εμπειρία Πελάτη</p>
+        <ul class="skills-list">
+            <li>Sales B2B, B2C</li>
+            <li>Customer Experience & Retention Strategy</li>
+            <li>Complaint Resolution & Empathic Communication</li>
+        </ul>
+
+        <p style="font-weight: 600; margin-top: 20px;">Τεχνολογία & Λειτουργική Διαχείριση</p>
+        <ul class="skills-list">
+            <li>CRM Systems (Salesforce, Retail Pro, SQL)</li>
+            <li>Team Coaching & Performance Development</li>
+            <li>Process Optimization & Quality Assurance</li>
+        </ul>
+
+        <h3 class="section-title">ΕΚΠΑΙΔΕΥΣΗ</h3>
+        <ul class="contact-info">
+            <li>**Certificate in Digital Marketing Tools & Applications (DIGIMA)** – Οικονομικό Πανεπιστήμιο Αθηνών</li>
+            <li>**Google Certifications** – IT Support & SQL</li>
+            <li>**Bachelor in Music Production & Technology** – Metropolitan College</li>
+        </ul>
+        
+        <h3 class="section-title">ΕΠΙΚΟΙΝΩΝΙΑ</h3>
+        <ul class="contact-info">
+            <li>**Email:** <a href="mailto:zozonis1@gmail.com" class="accent-text">zozonis1@gmail.com</a></li>
+            <li>**Τηλέφωνο:** +30 6970031900</li>
+            <li>**LinkedIn:** <a href="[ΠΡΟΣΘΕΣΤΕ ΤΟ URL ΤΟΥ LINKEDIN ΣΑΣ ΕΔΩ]" target="_blank" class="accent-text">[Σύνδεσμος Προφίλ LinkedIn]</a></li>
+            <li>**Γλώσσες:** English, Spanish, Greek (Fluent) | Basic German</li>
+        </ul>
+
+    </div>
+</body>
+</html>
